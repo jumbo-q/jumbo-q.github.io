@@ -1,0 +1,16 @@
+- name: Little Roco
+  photo: profile.jpg
+  info: Spirit Studies student, Roco Kingdom Academy of Magic
+  email: little.roco@example.edu
+  github: https://github.com/yourusername
+  researchgate: https://www.researchgate.net/profile/Little-Roco
+  scholar: https://scholar.google.com/citations?user=12NhEdQAAAAJ&hl=zh-CN
+  cv: assets/little-roco-cv.pdf
+  education:
+    [
+      "Current B.S. Spirit Studies, Roco Kingdom Academy of Magic",
+      "Apprentice Trainer, Roco Field Exploration Guild",
+    ]
+
+  educationshort:
+    ["Spirit Studies, Roco Academy", "Field Explorer, Roco Kingdom"]
