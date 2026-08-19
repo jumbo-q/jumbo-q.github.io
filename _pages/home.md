@@ -24,20 +24,20 @@ permalink: /
 
 <div class="home-intro" markdown="1">
 
-## Hi, I’m Little Roco! ✨
+## Hi, I'm Junbo Qi (戚俊博) 👋
 
-I am currently pursuing a degree in **Spirit Studies** at the **Roco Kingdom Academy of Magic**. My research focuses on cooperative strategies for multi-spirit battle teams, including role assignment, real-time coordination, and adaptive decision-making in unpredictable encounters.
+I am an M.Eng. student (MEXT Scholar) at the **Graduate School of Information, Production and Systems, Waseda University**, advised by Prof. Osamu Yoshie. My research centers on **post-training multi-modal large language models** — RLHF/RLVR, preference optimization, and agentic reasoning — and how these ideas apply to **generative recommendation**, **information retrieval**, and **embodied / GUI agents**.
 
-I believe a great team is not simply a collection of the strongest spirits. It is built through trust, complementary abilities, and a little bit of magical chemistry. My goal is to help every spirit find its perfect role and make the whole team shine brighter together.
+I currently work as an algorithm intern on the Multimodal Intelligence Team at **StepFun (阶跃星辰)**. Previously, I built and shipped end-to-end generative recommendation models at **JD.com**, worked on spatial-reasoning VLM post-training at **X-Humanoid**, and built generative pipelines and agents at **Codesk Inc.**
 
-When I am not studying battle formations or collecting research notes, you can usually find me exploring hidden corners of the kingdom, meeting new spirit companions, or testing slightly questionable spells. Feel free to knock on my door if you would like to exchange ideas, share an adventure, or team up for the next challenge! 🌿
+I enjoy turning research ideas into things that actually work in production, and I am always happy to chat about multi-modal LLMs, RL for recommendation, or embodied agents — feel free to reach out! 🙌
 
 </div>
 
 <div class="container">
 <div class="row">
 <center>
-<img src="{{ "/images/banner.jpg" | relative_url }}" width="100%" style="opacity: 0.9;"/><br/>
+<img src="{{ "/images/banner-placeholder.svg" | relative_url }}" width="100%" style="opacity: 0.9;"/><br/>
   <br/>
 </center>
 </div>
@@ -59,7 +59,7 @@ When I am not studying battle formations or collecting research notes, you can u
 
 ---
 
-### [Kingdom Activities](/services/)
+### [Experience](/services/)
 
 <div class="home-services">
 {% for group in site.data.academic_services %}
