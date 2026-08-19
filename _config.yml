@@ -17,29 +17,14 @@ affiliation: >
   StepFun (阶跃星辰)
 
 location: >
-  24 Fenggu Road, Lane 315<br/>
-  Xuhui District, Shanghai<br/>
-  China
+  Dahon Technology Building South Tower, 12F<br/>
+  3 Suzhou Street, Haidian District<br/>
+  Beijing, China
 
 contact: >
   <a href="mailto:junboqi.2003@gmail.com" target="_blank"><i class="fa fa-envelope fa-1x"></i> Contact via email</a> <br/>
-  <a href="https://github.com/jumbo-q" target="_blank"><i class="fa fa-github fa-1x"></i> GitHub</a>
-
-# Pages shown in navbar
-nav_pages:
-  - name: about
-  - name: News
-    url: allnews.html
-  - name: publications
-  - name: experience
-    url: services
-    label: Experience
-#  - name: talks
-#  - name: research
-#  - name: software
-#  - name: team
-#  - name: teaching
-  - name: blogs
+  <a href="https://github.com/jumbo-q" target="_blank"><i class="fa fa-github fa-1x"></i> GitHub</a> <br/>
+  <a href="https://dblp.uni-trier.de/pid/420/3540.html" target="_blank"><i class="ai ai-dblp fa-1x"></i> DBLP</a>
 
 include:
   - .htaccess
@@ -67,8 +52,8 @@ kramdown:
 plugins: ["jekyll/scholar"]
 
 scholar:
-  last_name: Roco
-  first_name: [Little]
+  last_name: Qi
+  first_name: [Junbo]
 
   style: citesty
   locale: en
@@ -76,8 +61,8 @@ scholar:
   source: /assets/
   bibliography: ref.bib
   bibliography_template: bibtemplate
-  sort_by: year, month
-  order: descending
+  sort_by: pub_order
+  order: ascending
 
   replace_strings: true
   join_strings: true

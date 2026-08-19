@@ -1,79 +1,60 @@
-<div align="center">
+# jumbo-q.github.io
 
-# 🌿 洛克王国主题个人主页 ✨
+Source for [https://jumbo-q.github.io](https://jumbo-q.github.io) — a single-page personal homepage built with [Jekyll](https://jekyllrb.com/) and [jekyll-scholar](https://github.com/inukshuk/jekyll-scholar), deployed to GitHub Pages via GitHub Actions.
 
-*ROCO Academic Homepage Template*
+The whole site is one page: a short bio, a full publication list, and a brief experience summary. There is no navbar and no other routes besides a `404` page.
 
-### 把学术旅程，装进一座会发光的小屋
+## Structure
 
-一款带着「洛克王国」气息的 Jekyll 学术主页模板。
+```
+_config.yml              site metadata, contact/footer info, jekyll-scholar config
+_data/pi.yml              name, current role, education, contact/profile links
+_data/news.yml            short timeline shown in the sidebar
+_pages/home.md            the entire page content (bio, publications, experience)
+_pages/404.md             fallback page
+_includes/sidebar.html    profile card + news, rendered next to the main content
+_includes/head.html       <head>, meta tags, MathJax, analytics
+_includes/footer.html     footer (contact / affiliation / location)
+_layouts/homelay.html     two-column layout used by home.md
+_layouts/bibtemplate.html per-entry template used to render each bibliography item
+assets/ref.bib            publication list (BibTeX, consumed by jekyll-scholar)
+_sass/SHB_css.scss        page styling (single theme, no theme switcher)
+images/                   background image, optional profile photo / banner
+.github/workflows/        CI: build with Jekyll, deploy to GitHub Pages
+```
 
-在这里，论文是一路收集的徽章，项目是刚刚解锁的新地图，  
-博客是冒险手记，而每一条学术动态，都是旅途中闪闪发亮的小事件。⭐
-
-不用和复杂的前端魔法缠斗——  
-填好资料、换上头像、推送到 GitHub Pages，  
-你的专属学术小屋就可以正式开门营业啦！🏡
-
-[🌐 在线示例](https://sxswz213.github.io/)
-
-<br>
-
-[![ROCO Academic Homepage Template 示例](example.png)](https://sxswz213.github.io/)
-
-<sub>🌱 愿每一份认真做出的研究，都能拥有一个可爱又体面的展示角落。</sub>
-
-</div>
-
-## 模板来源
-
-本项目基于原 `Academic Homepage Template` 改造而来，保留 MIT License，并感谢原模板提供的 Jekyll 页面结构、数据组织方式和学术主页基础样式。
-
-## 功能
-
-- 使用 Jekyll 生成静态网站，适合部署到 GitHub Pages。
-- 通过 `_config.yml` 管理站点标题、导航栏、联系方式和页脚。
-- 通过 `_data/*.yml` 管理新闻、成员、奖项、服务活动等内容。
-- 通过 `assets/ref.bib` 和 `jekyll-scholar` 管理论文列表。
-- 固定「喵喵」绿色主题，背景图为 `images/miaomiao.png`（可在 `_sass/SHB_css.scss` 中修改配色和背景图）。
-- 头像 / 横幅 / 论文配图均为可选：字段留空或注释掉时不会渲染任何占位框，填好真实图片路径后才会显示。
-
-## 使用方式
-
-安装依赖：
+## Local development
 
 ```bash
 bundle install
-```
-
-本地预览：
-
-```bash
 bundle exec jekyll serve
 ```
 
-浏览器打开：
+Then open `http://127.0.0.1:4000/`.
 
-```text
-http://127.0.0.1:4000/
-```
-
-只构建静态文件：
+To just build the static output into `_site/`:
 
 ```bash
 bundle exec jekyll build
 ```
 
-## 快速定制
+## Editing content
 
-1. 修改 `_config.yml`：站点标题、邮箱、机构、URL、导航栏和页脚信息。
-2. 修改 `_data/pi.yml`：个人简介、教育经历、主页链接、Google Scholar、ResearchGate 和 CV 路径。
-   - 想显示头像：把照片放进 `images/`，再把 `# photo: xxx.jpg` 这一行取消注释并改成你的文件名；不填就不会显示头像框。
-3. 想显示主页横幅：把图片放进 `images/`，再把 `_pages/home.md` 前置元数据里的 `# banner_image: /images/xxx.jpg` 取消注释并填好路径；不填就不会显示横幅。
-4. 替换 `images/miaomiao.png`：页面背景图；配色可在 `_sass/SHB_css.scss` 的 `body` 选择器中调整。
-5. 修改 `assets/ref.bib`：添加论文 BibTeX；每条论文可选填 `image` 字段（对应 `images/papers/` 下的文件名）来显示配图，不填则不显示图片框。
-6. 修改 `_data/`、`_pages/`、`_posts/`：更新新闻、页面和博客内容。
+- **Bio / experience**: edit `_pages/home.md` directly.
+- **Name, role, contact links**: edit `_data/pi.yml`. `photo` and `dblp`/`github`/`email`/`scholar`/`researchgate`/`cv` are all optional — leave a field unset (or commented out) and it simply won't render.
+- **Publications**: add a BibTeX entry to `assets/ref.bib`. Useful optional fields on top of the standard BibTeX ones:
+  - `role` — short tag shown next to the author line (e.g. `First Author`).
+  - `pub_order` — two-digit string (`01`, `02`, ...) controlling manual display order; the list is *not* sorted by date.
+  - `arxiv` / `url` / `doi` / `link` / `github` / `demo` — outbound link buttons.
+  - `image` — filename under `images/papers/`; if the file doesn't exist, no image box is rendered.
+- **News**: edit `_data/news.yml`, most recent first.
+- **Site-wide info**: `_config.yml` — title, description, deploy `url`, footer `affiliation`/`location`/`contact`.
+- **Background / colors**: `images/miaomiao.png` and the `body` selector in `_sass/SHB_css.scss`.
 
-## 许可证
+## Deployment
 
-本项目遵循 MIT License。详见 `LICENSE`。
+Pushing to `main` triggers `.github/workflows/jekyll-deploy.yml`, which builds the site with Bundler/Jekyll and publishes it to GitHub Pages using `actions/deploy-pages`. In the repository settings, **Settings → Pages → Build and deployment → Source** must be set to **GitHub Actions** (not "Deploy from a branch") for this to take effect.
+
+## License
+
+MIT. See `LICENSE`.
