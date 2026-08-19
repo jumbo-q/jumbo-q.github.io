@@ -1,11 +1,11 @@
 ---
-title: "Adventure Logs"
+title: "Blog"
 layout: page
 sitemap: false
 permalink: /blogs/
 ---
 
-Short notes from the road: research thoughts, kingdom fieldwork, and tiny discoveries made between one magical detour and the next.
+Notes on research, engineering, and things I learn along the way.
 
 <ul>
   {% for post in site.posts %}

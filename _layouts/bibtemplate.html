@@ -68,6 +68,18 @@ ol.bibliography li { padding: 0; margin: 0; }
 .badge-journal   { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
 
 .pub-authors { font-size: 0.87em; color: #555; margin-bottom: 4px; }
+.pub-role {
+  display: inline-block;
+  font-size: 0.72em;
+  font-weight: 700;
+  color: #0c5460;
+  background: #d1ecf1;
+  border: 1px solid #bee5eb;
+  border-radius: 4px;
+  padding: 1px 6px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
 .pub-venue   { font-size: 0.83em; color: #888; margin-bottom: 10px; font-style: italic; }
 
 .pub-btn {
@@ -149,7 +161,7 @@ ol.bibliography li { padding: 0; margin: 0; }
       {% endif %}
     </div>
 
-    <div class="pub-authors">{{ entry.author }}</div>
+    <div class="pub-authors">{{ entry.author }}{% if entry.role %}<span class="pub-role">{{ entry.role }}</span>{% endif %}</div>
 
     <div class="pub-venue">
       {% if entry.booktitle %}{{ entry.booktitle }}{% endif %}

@@ -1,14 +1,14 @@
 ---
-title: "Research Notes"
+title: "Publications"
 layout: gridlay
 sitemap: false
 permalink: /publications/
 ---
 
-## Research Notes & Publications
+## Publications
 
 <div class="jumbotron">
-These are Little Roco's research scrolls on spirit teamwork, battle coordination, and the occasional questionable spell that somehow became useful.
+Selected publications and preprints on multi-modal LLM post-training, generative recommendation, and embodied intelligence. Role tags next to my name (e.g. <b>First Author</b>) indicate my contribution.
 </div>
 
 {% bibliography --query @*[keywords ^= main] %}
