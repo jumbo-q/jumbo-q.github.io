@@ -1,5 +1,12 @@
-img { 
-    border-radius:5%;
+// ---------------------------------------------------------------------------
+// Fonts & base
+// ---------------------------------------------------------------------------
+
+$font-heading: 'Playfair Display', 'Noto Serif SC', serif;
+$font-body: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+
+img {
+  border-radius: 5%;
 }
 
 body {
@@ -7,11 +14,12 @@ body {
   --page-bg-image: url(#{$baseurl + "/images/miaomiao.png"});
   --link-color: #3f9f86;
   --link-hover-color: #2f826d;
-  --card-bg: rgba(255, 255, 255, 0.9);
-  --text-color: #111;
-  --muted-text-color: #444;
+  --card-bg: rgba(255, 255, 255, 0.94);
+  --text-color: #1c1c1c;
+  --muted-text-color: #5b5b5b;
 
   min-height: 100vh;
+  font-family: $font-body;
   color: var(--text-color);
   background-color: var(--page-bg-color);
   background-image: var(--page-bg-image);
@@ -29,69 +37,153 @@ a:hover {
   color: var(--link-hover-color);
 }
 
-.jumbotron {
-    padding:20px; 
-    padding-bottom:7px; 
-    margin-top:22px; 
-    margin-bottom:22px;
-    font-size: medium;
-    color: var(--text-color);
-    background: var(--card-bg);
-    border: 1px solid #e6e8eb;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+// ---------------------------------------------------------------------------
+// Single-column content sheet
+// ---------------------------------------------------------------------------
+
+.container-fluid {
+  max-width: 100%;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 
-.jumbotron a {
-  color: var(--link-color);
+.content-sheet {
+  max-width: 780px;
+  margin: 44px auto;
+  padding: 56px 64px;
+  background: var(--card-bg);
+  border-radius: 20px;
+  box-shadow: 0 24px 64px rgba(20, 40, 34, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.6);
 }
 
-.jumbotron p {
-  color: var(--muted-text-color);
+#homeid hr {
+  border: none;
+  border-top: 1px solid #e6e8eb;
+  opacity: 1;
+  margin: 40px 0;
 }
 
-.jumbotron h4 {
-  font-size: 1.08rem;
+// ---------------------------------------------------------------------------
+// Hero (name / role / links / education)
+// ---------------------------------------------------------------------------
+
+.hero {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.hero-photo {
+  display: block;
+  width: 132px;
+  height: 132px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  border: 4px solid #fff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.hero-name {
+  font-family: $font-heading;
   font-weight: 700;
+  font-size: 2.3rem;
+  letter-spacing: 0.01em;
+  color: #101010;
+  margin-bottom: 8px;
 }
 
-.jumbotron h4 a {
-  color: #444;
-}
-
-.sidebar-profile ul {
+.hero-role {
+  font-size: 1.02rem;
   color: var(--muted-text-color);
+  margin-bottom: 18px;
 }
 
-.sidebar-profile h4 {
-  margin-top: 16px;
-  margin-bottom: 2px;
+.hero-links {
+  margin-bottom: 18px;
 }
 
-.sidebar-info {
+.hero-links p {
+  margin: 0;
+}
+
+.hero-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin: 0 6px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--link-color);
+  font-size: 1.05rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
+}
+
+.hero-links a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.16);
+  color: var(--link-hover-color);
+}
+
+.hero-education {
+  font-size: 0.88rem;
   color: var(--muted-text-color);
-  font-size: 0.9rem;
-  margin-bottom: 10px;
+  letter-spacing: 0.01em;
 }
+
+// ---------------------------------------------------------------------------
+// Bio
+// ---------------------------------------------------------------------------
 
 .home-intro {
   color: var(--muted-text-color);
-  font-size: 1.05rem;
-  line-height: 1.7;
-  margin-top: 8px;
+  font-size: 1.06rem;
+  line-height: 1.85;
+  max-width: 620px;
+  margin: 8px auto 0;
+  text-align: center;
 }
 
 .home-intro p {
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
+
+// ---------------------------------------------------------------------------
+// Section headings
+// ---------------------------------------------------------------------------
+
+#homeid h3 {
+  font-family: $font-heading;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #101010;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+// ---------------------------------------------------------------------------
+// Experience
+// ---------------------------------------------------------------------------
 
 .experience-list {
   list-style: none;
   padding-left: 0;
   color: var(--text-color);
+  max-width: 620px;
+  margin: 0 auto;
 }
 
 .experience-list li {
-  padding: 6px 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  padding: 12px 0;
   border-bottom: 1px dashed #e6e8eb;
 }
 
@@ -99,45 +191,57 @@ a:hover {
   border-bottom: none;
 }
 
-#homeid h3 {
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: #000;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
+.exp-org {
+  font-weight: 600;
+  color: #101010;
+  flex-shrink: 0;
 }
 
-#homeid hr {
-  border-top: 1px solid #e6e8eb;
-  opacity: 1;
-  margin: 28px 0;
+.exp-detail {
+  color: var(--muted-text-color);
 }
 
-.btn {
-    margin-top: 5px;
-    margin-bottom: 5px;
-}
-
-.container-fluid {
-  max-width: 68%;
-}
+// ---------------------------------------------------------------------------
+// Footer
+// ---------------------------------------------------------------------------
 
 .container-footer {
   margin-right: auto;
   margin-left: auto;
-  max-width: 68%;
-  padding-left:  20px;
+  max-width: 780px;
+  padding-left: 20px;
   padding-right: 20px;
 }
 
-// Mobile / small-screen (portrait phone) adjustments
-@media (max-width: 991px) {
-  .container-fluid {
-    max-width: 92%;
-  }
+.panel-footer h5 {
+  font-family: $font-heading;
+  font-weight: 700;
+  font-size: 1rem;
+}
 
-  .container-footer {
+.panel-footer p {
+  color: var(--muted-text-color);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+// ---------------------------------------------------------------------------
+// Buttons
+// ---------------------------------------------------------------------------
+
+.btn {
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+// ---------------------------------------------------------------------------
+// Mobile / small-screen (portrait phone) adjustments
+// ---------------------------------------------------------------------------
+
+@media (max-width: 991px) {
+  .content-sheet {
     max-width: 92%;
+    padding: 40px 32px;
   }
 }
 
@@ -147,27 +251,29 @@ a:hover {
   }
 
   .container-fluid {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .content-sheet {
     max-width: 100%;
-    padding-left: 14px;
-    padding-right: 14px;
+    margin: 0 auto;
+    border-radius: 0;
+    padding: 32px 20px;
   }
 
   .container-footer {
     max-width: 100%;
-    padding-left: 14px;
-    padding-right: 14px;
+    padding-left: 20px;
+    padding-right: 20px;
   }
 
-  .jumbotron {
-    padding: 14px;
-    padding-bottom: 10px;
-    margin-top: 14px;
-    margin-bottom: 14px;
+  .hero-name {
+    font-size: 1.8rem;
   }
 
-  .jumbotron .row [class^="col-"],
-  .jumbotron .row [class*=" col-"] {
-    margin-bottom: 12px;
+  #homeid h3 {
+    font-size: 1.2rem;
   }
 
   #footer .row [class^="col-"] {
@@ -177,5 +283,5 @@ a:hover {
 }
 
 .MathJax_ref {
-  fill: #00bc8c!important;
+  fill: #00bc8c !important;
 }

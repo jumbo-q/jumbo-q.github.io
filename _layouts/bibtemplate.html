@@ -7,54 +7,50 @@ ol.bibliography li { padding: 0; margin: 0; }
 
 .pub-card {
   display: flex;
-  gap: 18px;
-  border: 1px solid #e0e0e0;
-  border-radius: 8px;
-  padding: 16px 20px;
-  margin-bottom: 16px;
-  background: #fff;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
-  transition: box-shadow 0.2s;
+  gap: 20px;
+  padding: 24px 0;
+  border-bottom: 1px solid #ececec;
 }
-.pub-card:hover { box-shadow: 0 4px 14px rgba(0,0,0,0.13); }
+.pub-card:last-child { border-bottom: none; padding-bottom: 4px; }
 
 .pub-img-wrap {
-  flex: 0 0 160px;
+  flex: 0 0 150px;
   display: flex;
   align-items: flex-start;
 }
 .pub-img-wrap img {
-  width: 160px;
-  height: 110px;
+  width: 150px;
+  height: 104px;
   object-fit: cover;
-  border-radius: 5px;
+  border-radius: 8px;
   border: 1px solid #ddd;
 }
 .pub-body { flex: 1; min-width: 0; }
 
 .pub-title {
-  font-size: 1.02em;
-  font-weight: 700;
+  font-size: 1.05em;
+  font-weight: 600;
   margin-bottom: 6px;
-  line-height: 1.4;
+  line-height: 1.45;
 }
-.pub-title a { color: #1a1a2e; text-decoration: none; }
-.pub-title a:hover { color: #0077cc; text-decoration: underline; }
+.pub-title a { color: #101010; text-decoration: none; }
+.pub-title a:hover { color: var(--link-color); text-decoration: underline; }
 
 .pub-badge {
   display: inline-block;
-  font-size: 0.68em;
+  font-size: 0.66em;
   font-weight: 600;
   padding: 2px 7px;
   border-radius: 4px;
   margin-left: 6px;
   vertical-align: middle;
+  white-space: nowrap;
 }
 .badge-preprint  { background: #fff3cd; color: #856404; border: 1px solid #ffc107; }
 .badge-conference{ background: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; }
 .badge-journal   { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
 
-.pub-authors { font-size: 0.87em; color: #555; margin-bottom: 4px; }
+.pub-authors { font-size: 0.88em; color: #555; margin-bottom: 4px; }
 .pub-role {
   display: inline-block;
   font-size: 0.72em;
@@ -66,8 +62,16 @@ ol.bibliography li { padding: 0; margin: 0; }
   padding: 1px 6px;
   margin-left: 6px;
   vertical-align: middle;
+  white-space: nowrap;
 }
-.pub-venue   { font-size: 0.83em; color: #888; margin-bottom: 10px; font-style: italic; }
+.pub-venue { font-size: 0.85em; color: #888; margin-bottom: 12px; font-style: italic; }
+
+.pub-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
 
 .pub-btn {
   display: inline-block;
@@ -77,10 +81,9 @@ ol.bibliography li { padding: 0; margin: 0; }
   border-radius: 4px;
   border: none;
   cursor: pointer;
-  margin-right: 5px;
-  margin-bottom: 4px;
   text-decoration: none;
   line-height: 1.6;
+  white-space: nowrap;
 }
 .btn-arxiv { background: #b31b1b; color: #fff; }
 .btn-doi   { background: #4a90d9; color: #fff; }
@@ -90,7 +93,7 @@ ol.bibliography li { padding: 0; margin: 0; }
 .btn-abs   { background: #e8a020; color: #fff; }
 .btn-github{ background: #0f5132; color: #fff; }
 .btn-demo  { background: #00a1d6; color: #fff; }
-.pub-btn:hover { opacity: 0.85; }
+.pub-btn:hover { opacity: 0.85; color: #fff; }
 
 .collapse-box {
   display: none;
@@ -154,7 +157,7 @@ ol.bibliography li { padding: 0; margin: 0; }
       {% if entry.booktitle or entry.journal %}, {% endif %}{{ entry.year }}
     </div>
 
-    <div>
+    <div class="pub-actions">
       {% assign bibtest = false %}
       {% if entry.file %}
         {% assign bibfile = "/papers/" | append: entry.file %}

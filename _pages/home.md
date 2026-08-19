@@ -6,6 +6,20 @@ permalink: /
 # banner_image: /images/your-banner.jpg  # add your banner image to /images and uncomment this line
 ---
 
+<div class="hero">
+{% for member in site.data.pi %}
+{% if member.photo %}
+<img class="hero-photo" src="{{ "/images/" | append: member.photo | relative_url }}" alt="{{ member.name }}"/>
+{% endif %}
+<h1 class="hero-name">{{ member.name }}</h1>
+<p class="hero-role">{{ member.info }}</p>
+<div class="hero-links">
+{% if member.email %}<a href="mailto:{{ member.email }}" target="_blank" title="Email"><i class="fa fa-envelope"></i></a>{% endif %}{% if member.dblp %}<a href="{{ member.dblp }}" target="_blank" title="DBLP"><i class="ai ai-dblp"></i></a>{% endif %}{% if member.scholar %}<a href="{{ member.scholar }}" target="_blank" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>{% endif %}{% if member.github %}<a href="{{ member.github }}" target="_blank" title="GitHub"><i class="fa fa-github"></i></a>{% endif %}{% if member.researchgate %}<a href="{{ member.researchgate }}" target="_blank" title="ResearchGate"><i class="ai ai-researchgate"></i></a>{% endif %}{% if member.cv %}<a href="{{ member.cv | relative_url }}" target="_blank" title="CV"><i class="ai ai-cv"></i></a>{% endif %}
+</div>
+{% if member.educationshort %}<p class="hero-education">{{ member.educationshort | join: " &middot; " }}</p>{% endif %}
+{% endfor %}
+</div>
+
 <div class="home-intro" markdown="1">
 
 Multimodal Intelligence Team, StepFun (阶跃星辰). Working on foundation models.
@@ -28,19 +42,19 @@ Interests: multi-modal LLM post-training, generative recommendation, embodied ag
 <br/>
 {% endif %}
 
----
+<hr/>
 
 ### Publications
 
 {% bibliography %}
 
----
+<hr/>
 
 ### Experience
 
 <ul class="experience-list">
-  <li><b>StepFun</b> (阶跃星辰) — Multimodal Intelligence Team, foundation models</li>
-  <li><b>JD.com</b> — Model Department, generative recommendation</li>
-  <li><b>X-Humanoid</b> — WFM System Team, embodied VLM post-training</li>
-  <li><b>Codesk Inc.</b> — AI Application, AIGC / agents</li>
+  <li><span class="exp-org">StepFun</span><span class="exp-detail">(阶跃星辰) &mdash; Multimodal Intelligence Team, foundation models</span></li>
+  <li><span class="exp-org">JD.com</span><span class="exp-detail">&mdash; Model Department, generative recommendation</span></li>
+  <li><span class="exp-org">X-Humanoid</span><span class="exp-detail">&mdash; WFM System Team, embodied VLM post-training</span></li>
+  <li><span class="exp-org">Codesk Inc.</span><span class="exp-detail">&mdash; AI Application, AIGC / agents</span></li>
 </ul>
