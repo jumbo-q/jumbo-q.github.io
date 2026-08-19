@@ -22,7 +22,7 @@ permalink: /
 
 <div class="home-intro" markdown="1">
 
-Multimodal Intelligence Team, StepFun (阶跃星辰). Working on foundation models.
+Multimodal Intelligence Team, StepFun. Working on foundation models.
 
 M.Eng. student (MEXT Scholar), Waseda University, advised by Prof. Osamu Yoshie.
 
@@ -42,19 +42,15 @@ Interests: multi-modal LLM post-training, generative recommendation, embodied ag
 <br/>
 {% endif %}
 
-<hr/>
-
-### Publications
-
-{% bibliography %}
-
-<hr/>
-
-### Experience
+<h3 class="section-title"><span>Experience</span></h3>
 
 <ul class="experience-list">
-  <li><span class="exp-org">StepFun</span><span class="exp-detail">(阶跃星辰) &mdash; Multimodal Intelligence Team, foundation models</span></li>
+  <li><span class="exp-org">StepFun</span><span class="exp-detail">&mdash; Multimodal Intelligence Team, foundation models</span></li>
   <li><span class="exp-org">JD.com</span><span class="exp-detail">&mdash; Model Department, generative recommendation</span></li>
   <li><span class="exp-org">X-Humanoid</span><span class="exp-detail">&mdash; WFM System Team, embodied VLM post-training</span></li>
   <li><span class="exp-org">Codesk Inc.</span><span class="exp-detail">&mdash; AI Application, AIGC / agents</span></li>
 </ul>
+
+<h3 class="section-title"><span>Publications</span></h3>
+
+{% bibliography %}
