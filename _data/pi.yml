@@ -1,16 +1,13 @@
-- name: Little Roco
-  photo: profile.jpg
-  info: Spirit Studies student, Roco Kingdom Academy of Magic
-  email: little.roco@example.edu
-  github: https://github.com/yourusername
-  researchgate: https://www.researchgate.net/profile/Little-Roco
-  scholar: https://scholar.google.com/citations?user=12NhEdQAAAAJ&hl=zh-CN
-  cv: assets/little-roco-cv.pdf
+- name: Junbo Qi (戚俊博)
+  photo: profile-placeholder.svg
+  info: M.Eng. Student, Graduate School of Information, Production and Systems, Waseda University
+  email: junboqi.2003@gmail.com
+  github: https://github.com/jumbo-q
   education:
     [
-      "Current B.S. Spirit Studies, Roco Kingdom Academy of Magic",
-      "Apprentice Trainer, Roco Field Exploration Guild",
+      "M.Eng. in Information, Production and Systems (MEXT Scholar), Waseda University, 2024.09 - 2026.09",
+      "B.Eng. in Traffic Engineering, School of Transportation, Southeast University, 2021.09 - 2025.06",
     ]
 
   educationshort:
-    ["Spirit Studies, Roco Academy", "Field Explorer, Roco Kingdom"]
+    ["M.Eng., Waseda University", "B.Eng., Southeast University"]

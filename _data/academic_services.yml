@@ -1,10 +1,22 @@
-- section: Kingdom Research Service
+- section: "StepFun (阶跃星辰) — Multimodal Intelligence Team, Algorithm Intern | Apr 2026 – Present"
   items:
-    - Reviewer, Roco Young Scholars' Spirit Battle Symposium, 2026.
-    - Volunteer mentor, Roco Academy New Trainer Research Camp, 2025.
+    - Build multi-modal base training data for iterating GUI-agent capabilities in Step-3.7, including protocol design and cross-team data collaboration.
+    - Contribute to the iteration of a 4B-parameter ToB model featured at WAIC.
 
-- section: Adventure & Outreach
+- section: "JD.com — Model Department, Algorithm Intern | May 2025 – Mar 2026"
   items:
-    - Organizer, Hidden Forest Cooperative Strategy Workshop, 2026.
-    - Field note collector, Moonlight Lake Spirit Observation Week, 2025.
-    - Demo trainer, Beginner-Friendly Magical Chemistry Lab, 2025.
+    - Owned end-to-end generative recommendation modeling (Qwen2.5 backbone) for the JD App Mbox and homepage Feed, covering SFT, RLHF, offline evaluation, and full-scale rollout.
+    - Mbox full launch drove order PV +5.46%, click PV +5.30%, UCTR +1.45%, UCVR +0.79%; homepage Feed diversion drove PV +2.15%, UCTR +1.36%, UCVR +1.02%.
+    - Proposed Noise-Robust GRPO (AdaGRPO) to counter ranker exposure bias and unreliable per-sample reward signals during RL training.
+    - Designed diversity-aware reward shaping balancing recommendation relevance and diversity; the personalized-diversity variant improved ad exposure +0.25%, browsing depth +0.19%, UCTR +0.36%, and time-on-app +0.39%.
+    - Helped build model-efficiency tooling and the iteration infrastructure for the Mbox and Feed recommendation models.
+
+- section: "X-Humanoid — WFM System Team, Algorithm Intern | Jan 2025 – May 2025"
+  items:
+    - Built pairwise preference data for spatial-understanding tasks with a Dropout-NTP pipeline, and applied MPO to mix preference objectives, improving spatial reasoning while reducing hallucination.
+    - Supported the early RLHF stage multi-task mixing for Pelican-VL 1.0.
+
+- section: "Codesk Inc. — AI Application Team, Algorithm Intern | Jun 2024 – Sep 2024"
+  items:
+    - Designed a two-stage SDXL-Base pipeline for pixel-art isometric AIGC asset generation.
+    - Built a UGC agent by designing tool-call schemas and synthesizing trace data to fine-tune Qwen2-7B, reaching 97% tool-call accuracy.
