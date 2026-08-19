@@ -22673,6 +22673,59 @@ a:hover {
   padding-right: 20px;
 }
 
+@media (max-width: 991px) {
+  .container-fluid, .container-sm, .container-md, .container-lg, .container-xl, .container-xxl {
+    max-width: 92%;
+  }
+  .container-footer {
+    max-width: 92%;
+  }
+}
+@media (max-width: 576px) {
+  body {
+    background-attachment: scroll;
+  }
+  .container-fluid, .container-sm, .container-md, .container-lg, .container-xl, .container-xxl {
+    max-width: 100%;
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+  .container-footer {
+    max-width: 100%;
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+  .jumbotron {
+    padding: 14px;
+    padding-bottom: 10px;
+    margin-top: 14px;
+    margin-bottom: 14px;
+  }
+  .jumbotron .row [class^=col-],
+  .jumbotron .row [class*=" col-"] {
+    margin-bottom: 12px;
+  }
+  .jumbotron .row .col-sm-3 img,
+  .jumbotron .row .col-sm-2 img {
+    max-width: 160px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+  }
+  .navbar-brand {
+    font-size: 1.05rem;
+    white-space: normal;
+  }
+  .theme-select {
+    margin-top: 10px;
+    margin-left: 0;
+    width: 100%;
+  }
+  #footer .row [class^=col-] {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+}
 .well-collapse {
   padding-left: 20px;
   padding-right: 20px;

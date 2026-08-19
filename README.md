@@ -72,8 +72,8 @@ bundle exec jekyll build
 
 1. 修改 `_config.yml`：站点标题、邮箱、机构、URL、导航栏和默认主题 `theme_style`。
 2. 修改 `_data/pi.yml`：个人简介、教育经历、主页链接、Google Scholar、ResearchGate 和 CV 路径。
-3. 替换 `images/profile.jpg`：主页头像。
-4. 替换 `images/banner.jpg`：主页横幅。
+3. 替换 `images/profile-placeholder.svg`：主页头像（默认使用占位图，可换成自己的照片）。
+4. 替换 `images/banner-placeholder.svg`：主页横幅（默认使用占位图，可换成自己的照片/项目图）。
 5. 替换 `images/miaomiao.png`、`images/shuilanlan.png`、`images/huohua.png`、`images/maodou.png` 或 `images/emoding.png`：对应主题的页面背景图。
 6. 修改 `_data/themes.yml`：调整主题显示名；修改 `_sass/SHB_css.scss`：调整主题颜色。
 7. 修改 `assets/ref.bib`：添加论文 BibTeX。
