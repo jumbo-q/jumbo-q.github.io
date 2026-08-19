@@ -4,7 +4,6 @@ email: junboqi.2003@gmail.com
 description: Junbo Qi's academic homepage — Multi-Modal LLMs, Generative Recommendation, and Embodied Intelligence
 baseurl: ""
 url: "https://jumbo-q.github.io"
-theme_style: miaomiao
 
 # Google analytics ID: Uncomment and add your own if needed
 # google_analytics: XX
