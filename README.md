@@ -35,12 +35,8 @@
 - 通过 `_config.yml` 管理站点标题、导航栏、联系方式和页脚。
 - 通过 `_data/*.yml` 管理新闻、成员、奖项、服务活动等内容。
 - 通过 `assets/ref.bib` 和 `jekyll-scholar` 管理论文列表。
-- 内置五个洛克王国主题，可在页面右上角一键切换，并自动记住上次选择：
-  - `喵喵`：默认绿色主题，背景图为 `images/miaomiao.png`。
-  - `水蓝蓝`：蓝色主题，背景图为 `images/shuilanlan.png`。
-  - `火花`：橙红色主题，背景图为 `images/huohua.png`。
-  - `大耳帽兜`：粉色主题，背景图为 `images/maodou.png`。
-  - `恶魔叮`：棕色主题，背景图为 `images/emoding.png`。
+- 固定「喵喵」绿色主题，背景图为 `images/miaomiao.png`（可在 `_sass/SHB_css.scss` 中修改配色和背景图）。
+- 头像 / 横幅 / 论文配图均为可选：字段留空或注释掉时不会渲染任何占位框，填好真实图片路径后才会显示。
 
 ## 使用方式
 
@@ -70,14 +66,13 @@ bundle exec jekyll build
 
 ## 快速定制
 
-1. 修改 `_config.yml`：站点标题、邮箱、机构、URL、导航栏和默认主题 `theme_style`。
+1. 修改 `_config.yml`：站点标题、邮箱、机构、URL、导航栏和页脚信息。
 2. 修改 `_data/pi.yml`：个人简介、教育经历、主页链接、Google Scholar、ResearchGate 和 CV 路径。
-3. 替换 `images/profile-placeholder.svg`：主页头像（默认使用占位图，可换成自己的照片）。
-4. 替换 `images/banner-placeholder.svg`：主页横幅（默认使用占位图，可换成自己的照片/项目图）。
-5. 替换 `images/miaomiao.png`、`images/shuilanlan.png`、`images/huohua.png`、`images/maodou.png` 或 `images/emoding.png`：对应主题的页面背景图。
-6. 修改 `_data/themes.yml`：调整主题显示名；修改 `_sass/SHB_css.scss`：调整主题颜色。
-7. 修改 `assets/ref.bib`：添加论文 BibTeX。
-8. 修改 `_data/`、`_pages/`、`_posts/`：更新新闻、页面和博客内容。
+   - 想显示头像：把照片放进 `images/`，再把 `# photo: xxx.jpg` 这一行取消注释并改成你的文件名；不填就不会显示头像框。
+3. 想显示主页横幅：把图片放进 `images/`，再把 `_pages/home.md` 前置元数据里的 `# banner_image: /images/xxx.jpg` 取消注释并填好路径；不填就不会显示横幅。
+4. 替换 `images/miaomiao.png`：页面背景图；配色可在 `_sass/SHB_css.scss` 的 `body` 选择器中调整。
+5. 修改 `assets/ref.bib`：添加论文 BibTeX；每条论文可选填 `image` 字段（对应 `images/papers/` 下的文件名）来显示配图，不填则不显示图片框。
+6. 修改 `_data/`、`_pages/`、`_posts/`：更新新闻、页面和博客内容。
 
 ## 许可证
 

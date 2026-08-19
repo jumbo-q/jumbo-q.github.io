@@ -1,7 +1,9 @@
 <div class="sidebar-profile">
 {% for member in site.data.pi %}
    <center>
+   {% if member.photo %}
    <a href="{{ "/about" | relative_url }}"><img src="{{ "/images/" | append: member.photo | relative_url }}" width="60%" style="block:inline; margin-left:auto; margin-right:auto; margin-bottom:5px;"/></a>
+   {% endif %}
    <h4>{{ member.name }}</h4>
    <div style="margin-bottom:5px">
    {% if member.email %}<a href="mailto:{{ member.email }}" target="_blank"><i class="fa fa-envelope-square fa-3x"></i></a> {% endif %}

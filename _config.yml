@@ -4,7 +4,6 @@ email: junboqi.2003@gmail.com
 description: Junbo Qi's academic homepage — Multi-Modal LLMs, Generative Recommendation, and Embodied Intelligence
 baseurl: ""
 url: "https://jumbo-q.github.io"
-theme_style: miaomiao
 
 # Google analytics ID: Uncomment and add your own if needed
 # google_analytics: XX
@@ -14,13 +13,13 @@ theme_style: miaomiao
 # Footer info
 affiliation: >
   Junbo Qi (戚俊博)<br/>
-  M.Eng. Student<br/>
-  Graduate School of Information, Production and Systems, Waseda University
+  Multimodal Intelligence Team, Foundation Model<br/>
+  StepFun (阶跃星辰)
 
 location: >
-  2-7 Hibikino, Wakamatsu-ku<br/>
-  Kitakyushu, Fukuoka 808-0135<br/>
-  Japan
+  24 Fenggu Road, Lane 315<br/>
+  Xuhui District, Shanghai<br/>
+  China
 
 contact: >
   <a href="mailto:junboqi.2003@gmail.com" target="_blank"><i class="fa fa-envelope fa-1x"></i> Contact via email</a> <br/>

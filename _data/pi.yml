@@ -1,6 +1,6 @@
 - name: Junbo Qi (戚俊博)
-  photo: profile-placeholder.svg
-  info: M.Eng. Student, Graduate School of Information, Production and Systems, Waseda University
+  # photo: profile-placeholder.svg  # add your photo file to /images and uncomment this line
+  info: Multimodal Intelligence Team, StepFun (阶跃星辰) · Foundation Model · M.Eng. Student, Waseda University
   email: junboqi.2003@gmail.com
   github: https://github.com/jumbo-q
   education:
