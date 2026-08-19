@@ -11,10 +11,14 @@ permalink: /about/
 
 <div class="jumbotron">
 <div class="row">
+{% if member.photo %}
 <div class="col-sm-3">
   <img src="{{ "/images/" | append: member.photo | relative_url }}" width="100%" style="max-width:250px"/>
 </div>
 <div class="col-sm-9 col-xs-12" style="top: 10px">
+{% else %}
+<div class="col-sm-12" style="top: 10px">
+{% endif %}
   
   <h3>{{ member.name }}</h3>
   
@@ -26,11 +30,11 @@ permalink: /about/
   {% if member.researchgate %} <a href="{{ member.researchgate }}" target="_blank"><i class="ai ai-researchgate-square ai-3x"></i></a> {% endif %}
 
   <p>
-    I am an M.Eng. student (MEXT Scholar) at the <b>Graduate School of Information, Production and Systems, Waseda University</b>, advised by Prof. Osamu Yoshie. My work focuses on the post-training of multi-modal large language models — RLHF/RLVR, preference optimization, and agentic reasoning — and on how these techniques transfer to generative recommendation, information retrieval, and embodied/GUI agents.
+    I currently work on the <b>Multimodal Intelligence Team</b> at <b>StepFun (阶跃星辰)</b>, focusing on foundation model training and post-training. I am also an M.Eng. student (MEXT Scholar) at the <b>Graduate School of Information, Production and Systems, Waseda University</b>, advised by Prof. Osamu Yoshie. My work focuses on the post-training of multi-modal large language models — RLHF/RLVR, preference optimization, and agentic reasoning — and on how these techniques transfer to generative recommendation, information retrieval, and embodied/GUI agents.
   </p>
 
   <p>
-    Before Waseda, I completed my B.Eng. in Traffic Engineering at Southeast University. Since then I have worked as an algorithm intern at StepFun (阶跃星辰), JD.com, X-Humanoid, and Codesk Inc., shipping generative recommendation models and preference-optimization algorithms to production at scale, and contributing to several embodied-AI and multi-modal research projects. See <a href="{{ "/services/" | relative_url }}">Experience</a> for details.
+    Before StepFun, I completed my B.Eng. in Traffic Engineering at Southeast University and worked as an algorithm intern at JD.com, X-Humanoid, and Codesk Inc., shipping generative recommendation models and preference-optimization algorithms to production at scale, and contributing to several embodied-AI and multi-modal research projects. See <a href="{{ "/services/" | relative_url }}">Experience</a> for details.
   </p>
 
   <ul style="overflow: hidden">
