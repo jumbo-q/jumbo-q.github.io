@@ -133,3 +133,44 @@ summary:hover { color: var(--ink); }
   .hero h1 { font-size: 40px; }
   .hero-statement { font-size: 32px; }
 }
+
+/* Minimal refinement: fewer labels, a compact introduction, full-width titles. */
+.hero { padding: 59px 0 47px; }
+.hero-heading { margin-top: 0; }
+.hero h1 { font-size: 56px; }
+.hero-focus { margin-top: 14px; color: var(--accent); font-size: 16px; letter-spacing: -.015em; }
+.hero-focus span { color: #9b9f90; margin-inline: 7px; }
+.hero-bottom { display: block; margin-top: 15px; }
+.hero-bio { max-width: none; font-size: 13px; text-wrap: pretty; }
+.profile-links { justify-content: flex-start; margin-top: 18px; gap: 24px; }
+.section-heading { margin-bottom: 12px; }
+.section-heading > div { gap: 18px; }
+h2 { font-size: 22px; }
+.publication { display: block; padding: 23px 0; }
+.pub-title { font-size: 16px; line-height: 1.5; max-width: none; text-wrap: balance; }
+.pub-authors { margin-top: 6px; }
+.pub-venue { margin-bottom: 5px; }
+.pub-links { margin-top: 8px; }
+.pub-disclosures { margin-top: 4px; }
+.experience-row { grid-template-columns: 230px 1fr 65px; gap: 22px; }
+.experience-row h3, .education-row h3 { text-wrap: balance; }
+.experience-row p, .education-row p { text-wrap: pretty; }
+@media (max-width: 800px) {
+  .hero { padding: 45px 0 37px; }
+  .hero h1 { font-size: 49px; }
+  .experience-row { grid-template-columns: 180px 1fr; gap: 12px; }
+}
+@media (max-width: 480px) {
+  .hero { padding-top: 37px; }
+  .hero h1 { font-size: 43px; }
+  .hero-focus { font-size: 13px; margin-top: 13px; }
+  .hero-focus span { margin-inline: 3px; }
+  .hero-bio { font-size: 12px; line-height: 1.85; }
+  .pub-title { font-size: 15px; }
+  .pub-venue { text-wrap: balance; }
+  .publication { padding-block: 21px; }
+  .experience-row { grid-template-columns: 1fr; gap: 6px; }
+  .experience-row h3 span { white-space: nowrap; }
+  .current-label { grid-column: 1; }
+  .footer-contact { font-size: 23px; }
+}

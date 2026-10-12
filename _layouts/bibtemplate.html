@@ -1,9 +1,8 @@
 ---
 ---
 <article class="publication" aria-labelledby="title-{{ entry.key }}">
-  <div class="pub-meta"><span class="pub-order">{{ entry.pub_order }}</span>{% if entry.year %}<span>{{ entry.year }}</span>{% endif %}</div>
   <div class="pub-body">
-    <p class="pub-venue">{% if entry.booktitle %}{{ entry.booktitle }}{% elsif entry.journal %}{{ entry.journal }}{% endif %}</p>
+    <p class="pub-venue">{% if entry.booktitle %}{{ entry.booktitle }}{% elsif entry.journal %}{{ entry.journal }}{% if entry.year %} · {{ entry.year }}{% endif %}{% endif %}</p>
     <h3 id="title-{{ entry.key }}" class="pub-title">
       {% if entry.arxiv %}<a href="{{ entry.arxiv }}" target="_blank" rel="noopener noreferrer">{{ entry.title }}</a>
       {% elsif entry.url %}<a href="{{ entry.url }}" target="_blank" rel="noopener noreferrer">{{ entry.title }}</a>
