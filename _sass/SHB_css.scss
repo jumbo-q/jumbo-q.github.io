@@ -1,7 +1,5 @@
-/* Space Grotesk is self-hosted under the SIL Open Font License. */
-@font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/space-grotesk-latin-600-normal.woff2") format("woff2"); }
-/* Warm paper, readable type, and a single quiet accent. */
-:root { --paper: #f3eddf; --ink: #39362e; --muted: #746e61; --accent: #797a60; --line: #d9cfbd; --wash: #eae2d2; }
+/* White canvas, system typography, and a single quiet accent. */
+:root { --paper: #ffffff; --ink: #39362e; --muted: #746e61; --accent: #797a60; --line: #d9cfbd; --wash: #f7f7f5; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 32px; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, "Noto Sans SC", sans-serif; font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
@@ -19,9 +17,9 @@ p, h1, h2, h3, h4 { margin: 0; }
 .site-header nav a { padding: 8px 0; white-space: nowrap; }
 .site-header nav span { margin-left: 5px; }
 .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; gap: 40px 64px; padding: 66px 0 56px; }
-.hero h1 { font-family: "Space Grotesk", "Avenir Next", "Helvetica Neue", sans-serif; font-size: 84px; font-weight: 600; letter-spacing: -.025em; line-height: 1.08; white-space: nowrap; }
+.hero h1 { font-family: inherit; font-size: 60px; font-weight: 500; letter-spacing: .025em; line-height: 1.08; white-space: nowrap; }
 .surname { font-style: normal; }
-.chinese-name { margin-top: 18px; font-family: "PingFang SC", "Noto Sans SC", sans-serif; font-size: 22px; font-weight: 400; letter-spacing: .2em; line-height: 1.5; }
+.chinese-name { margin-top: 18px; font-family: inherit; font-size: 22px; font-weight: 400; letter-spacing: .2em; line-height: 1.5; }
 .aliases { margin-top: 9px; font-size: 16px; color: var(--muted); letter-spacing: .08em; white-space: nowrap; }
 .hero-intro { padding-left: 38px; }
 .hero-focus { color: var(--ink); font-size: 28px; font-weight: 500; line-height: 1.5; letter-spacing: -.025em; }
@@ -110,7 +108,7 @@ summary:hover { color: var(--ink); }
   .site-header { gap: 25px; }
   .site-header nav { column-gap: 18px; font-size: 14px; }
   .hero { gap: 34px; padding: 48px 0; }
-  .hero h1 { font-size: clamp(46px, 7.8vw, 62px); }
+  .hero h1 { font-size: clamp(42px, 7vw, 52px); }
   .hero-intro { padding-left: 25px; }
   .experience-row { grid-template-columns: 185px minmax(0, 1fr); gap: 18px; }
   .contact-columns { grid-template-columns: 1fr; gap: 28px; }
@@ -124,7 +122,7 @@ summary:hover { color: var(--ink); }
   .site-header nav { display: grid; grid-template-columns: repeat(3, max-content); justify-content: end; gap: 2px 16px; font-size: 14px; }
   .site-header nav a { padding: 4px 0; }
   .hero { grid-template-columns: 1fr; gap: 30px; padding: 39px 0 37px; }
-  .hero h1 { font-size: 62px; }
+  .hero h1 { font-size: 46px; }
   .chinese-name { font-size: 21px; margin-top: 17px; }
   .hero-intro { padding-left: 0; border-left: 0; }
   .hero-focus { font-size: 23px; }
@@ -157,7 +155,7 @@ summary:hover { color: var(--ink); }
 @media (max-width: 360px) {
   .site-header { gap: 12px; }
   .site-header nav { column-gap: 10px; font-size: 13px; }
-  .hero h1 { font-size: 52px; }
+  .hero h1 { font-size: 41px; }
   .employment-type { margin-left: 0; padding-left: 0; border-left: 0; display: block; margin-top: 3px; }
   .contact-list > div { grid-template-columns: 1fr; gap: 0; margin-top: 14px; }
 }

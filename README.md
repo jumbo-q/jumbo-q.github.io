@@ -1,6 +1,6 @@
 # Junbo Qi — personal homepage
 
-A restrained, responsive research homepage built with Jekyll and jekyll-scholar. Warm beige, charcoal typography, muted olive accents, and a single reading column keep the emphasis on the work.
+A restrained, responsive research homepage built with Jekyll and jekyll-scholar. Pure white, charcoal typography, muted olive accents, and a single reading column keep the emphasis on the work.
 
 ## Content
 
@@ -31,7 +31,7 @@ JEKYLL_ENV=production bundle exec jekyll build
 
 ## Design and accessibility
 
-The layout adapts to narrow mobile screens without hiding content. Text links replace icon-font dependencies. A self-hosted Space Grotesk nameplate and system body fonts keep the design usable without third-party font requests. The font license is included in `assets/fonts/OFL.txt`. Skip navigation, visible keyboard focus, semantic headings, reduced-motion support, and print styles are included. MathJax continues to render mathematical notation in publication titles. Analytics loads only when its corresponding ID is configured.
+The layout adapts to narrow mobile screens without hiding content. Text links replace icon-font dependencies. The original system sans-serif typography keeps the design usable without third-party font requests. Skip navigation, visible keyboard focus, semantic headings, reduced-motion support, and print styles are included. MathJax continues to render mathematical notation in publication titles. Analytics loads only when its corresponding ID is configured.
 
 ## Deployment
 

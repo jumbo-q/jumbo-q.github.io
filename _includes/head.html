@@ -1,7 +1,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f3eddf">
+  <meta name="theme-color" content="#ffffff">
   <title>{% if page.title and page.title != site.title %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}</title>
   <meta name="description" content="{{ site.description | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
@@ -11,7 +11,6 @@
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/images/monogram.svg' | relative_url }}?v=spark-20261012">
   <link rel="alternate icon" href="{{ '/favicon.ico' | relative_url }}">
-  <link rel="preload" href="{{ '/assets/fonts/space-grotesk-latin-600-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% if jekyll.environment == 'production' %}{% include analytics.html %}{% endif %}
   {% include mathjax.html %}
