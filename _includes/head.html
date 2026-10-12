@@ -9,8 +9,9 @@
   <meta property="og:title" content="{{ site.title | escape }} — Foundation Models, Web Coding &amp; 3D">
   <meta property="og:description" content="{{ site.description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <link rel="icon" type="image/svg+xml" href="{{ '/images/monogram.svg' | relative_url }}?v=fold-20261012">
+  <link rel="icon" type="image/svg+xml" href="{{ '/images/monogram.svg' | relative_url }}?v=spark-20261012">
   <link rel="alternate icon" href="{{ '/favicon.ico' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/space-grotesk-latin-600-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% if jekyll.environment == 'production' %}{% include analytics.html %}{% endif %}
   {% include mathjax.html %}

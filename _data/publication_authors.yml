@@ -1,4 +1,4 @@
-# Verified source order; keep names synchronized with assets/ref.bib.
+# Verified source order; contribution markers updated by Junbo Qi. Keep names synchronized with assets/ref.bib.
 qi2026evic:
   names:
   - Junbo Qi
@@ -49,6 +49,8 @@ qi2026genrec:
   - Sulong Xu
   - Shengjie Li
   source: https://arxiv.org/abs/2604.14878
+  equal_contributors:
+  - Junbo Qi
 qi2026pelicanvl:
   names:
   - Yi Zhang
@@ -129,6 +131,8 @@ qi2025m2chat:
   - Qifeng Liu
   - Yike Guo
   source: https://arxiv.org/abs/2311.17963
+  equal_contributors:
+  - Junbo Qi
 qi2026animer:
   names:
   - Chengfeng Zhao

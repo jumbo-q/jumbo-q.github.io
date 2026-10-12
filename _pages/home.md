@@ -11,8 +11,8 @@ permalink: /
     <p class="aliases">{% for member in site.data.pi %}{{ member.aliases | join: " / " }}{% endfor %}</p>
   </div>
   <div class="hero-intro">
-    <p class="hero-focus">Foundation Models<br><span>Web Coding · 3D</span></p>
-    <p class="hero-bio">Building foundation-model capabilities for Web Coding, with a focus on 3D.<br><span>Multimodal Intelligence Team, StepFun.</span></p>
+    <p class="hero-focus">Foundation Models<br><span>Web Coding</span></p>
+    <p class="hero-bio">Focused on 3D Coding.</p>
   </div>
 </section>
 <section class="section contact-section" id="contact" aria-labelledby="contact-title">
@@ -47,14 +47,14 @@ permalink: /
 <section class="section" id="experience" aria-labelledby="experience-title">
   <div class="section-heading"><div><span class="section-number">01 /</span><h2 id="experience-title">Work Experience</h2></div></div>
   <article class="employer" aria-labelledby="stepfun-title">
-  <header class="work-company"><h3 id="stepfun-title">StepFun <span lang="zh-CN">阶跃星辰</span></h3><p>Multimodal Intelligence Team · Foundation Models</p></header>
+  <header class="work-company"><h3 id="stepfun-title">StepFun <span lang="zh-CN">阶跃星辰</span></h3><p>Multimodal Intelligence Team</p></header>
   <div class="career-stages">
   <div class="career-row">
-    <div><h4>Full-time <span class="employment-type">FTE</span></h4><p>Web Coding · Focus on 3D</p></div>
+    <div><h4>Full-time <span class="employment-type">FTE</span></h4><p>Foundation Models · Web Coding</p><p class="career-focus">Focus on 3D Coding</p></div>
     <span class="date"><time datetime="2026-09">2026.09</time> — Present</span>
   </div>
   <div class="career-row">
-    <div><h4>Pre-employment Intern</h4><p>GUI Agents for foundation models</p></div>
+    <div><h4>Pre-employment Intern</h4><p>Foundation Models · GUI Agents</p></div>
     <span class="date"><time datetime="2026-04">2026.04</time> — <time datetime="2026-09">2026.09</time></span>
   </div>
   </div>
