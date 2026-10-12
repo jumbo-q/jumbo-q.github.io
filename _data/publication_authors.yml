@@ -1,0 +1,136 @@
+# Verified source order; keep names synchronized with assets/ref.bib.
+qi2026evic:
+  names:
+  - Junbo Qi
+  - Yi Zhang
+  - Hanchu Ni
+  - Che Liu
+  - Zhimin Yao
+  - Ruilin Yang
+  - Xiancong Ren
+  - Liangjian Wen
+  - Wei Ge
+  - Yuya Ieiri
+  - Osamu Yoshie
+  - Yong Dai
+  - Xiaozhu Ju
+  source: https://aclanthology.org/2026.acl-long.1870/
+qi2026ampo:
+  names:
+  - Junbo Qi
+  - Yanyan Zou
+  - Xuanhua Yang
+  - Sulong Xu
+  - Ying Sun
+  - Shengjie Li
+  source: https://dblp.org/rec/conf/sigir/QiZYXSL26
+qi2026adagrpo:
+  names:
+  - Kewei Xu
+  - Junbo Qi
+  - Yanyan Zou
+  - Pengfei Zhang
+  - Xingzhi Yao
+  - Shengjie Li
+  source: https://arxiv.org/abs/2606.08480
+qi2026genrec:
+  names:
+  - Yanyan Zou
+  - Junbo Qi
+  - Lunsong Huang
+  - Yu Li
+  - Kewei Xu
+  - Jiabao Gao
+  - Binglei Zhao
+  - Xuanhua Yang
+  - Sulong Xu
+  - Shengjie Li
+  source: https://arxiv.org/abs/2604.14878
+qi2026pelicanvl:
+  names:
+  - Yi Zhang
+  - Che Liu
+  - Xiancong Ren
+  - Hanchu Ni
+  - Shuai Zhang
+  - Zeyuan Ding
+  - Jiayu Hu
+  - Haozhe Shan
+  - Zhenwei Niu
+  - Zhaoyang Liu
+  - Shuang Liu
+  - Yue Zhao
+  - Junbo Qi
+  - Qinfan Zhang
+  - Dengjie Li
+  - Yidong Wang
+  - Jiachen Luo
+  - Zenglin Xu
+  - Bin Shen
+  - Qifan Wang
+  - Yong Dai
+  - Jian Tang
+  - Xiaozhu Ju
+  source: https://pelican-vl.github.io/
+  note: Author order and spelling follow the official project page author header;
+    older arXiv metadata differs.
+qi2026balance:
+  names:
+  - Ying Sun
+  - Yanyan Zou
+  - Xiao Wang
+  - Hanchuan Xu
+  - Xuanhua Yang
+  - Sulong Xu
+  - Junbo Qi
+  - Shengjie Li
+  source: https://dblp.org/rec/conf/sigir/SunZWXYXQL26
+qi2026unic:
+  names:
+  - Chengfeng Zhao
+  - Junbo Qi
+  - Yulou Liu
+  - Zhiyang Dou
+  - Minchen Li
+  - Taku Komura
+  - Ziwei Liu
+  - Wenping Wang
+  - Yuan Liu
+  source: https://arxiv.org/abs/2603.25580
+qi2026androiddaily:
+  names:
+  - Yifan Sui
+  - Xin Huang
+  - Hongbing Li
+  - Fang Xu
+  - Jiahe Lv
+  - Haolong Yan
+  - Yeqing Shen
+  - Litao Liu
+  - Zhimin Fan
+  - Ziyang Meng
+  - Jia Wang
+  - Junbo Qi
+  - Kaijun Tan
+  - Zheng Ge
+  - Xiangyu Zhang
+  - Daxin Jiang
+  - Osamu Yoshie
+  source: https://arxiv.org/abs/2605.27761
+qi2025m2chat:
+  names:
+  - Xiaowei Chi
+  - Junbo Qi
+  - Rongyu Zhang
+  - Shanghang Zhang
+  - Qifeng Liu
+  - Yike Guo
+  source: https://arxiv.org/abs/2311.17963
+qi2026animer:
+  names:
+  - Chengfeng Zhao
+  - Junbo Qi
+  - Wangpok Tse
+  - Zekai Gu
+  source: https://github.com/AfterJourney00/mmd_to_smpl
+  label: Contributors

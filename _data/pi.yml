@@ -1,8 +1,12 @@
 - name: Junbo Qi (戚俊博)
   # photo: profile-placeholder.svg  # add your photo file to /images and uncomment this line
   info: Foundation Models · Web Coding & 3D, StepFun (阶跃星辰)
+  aliases: [Clay, 土豆]
+  wechat: potatosaladtudou
   email: junboqi.2003@gmail.com
   github: https://github.com/jumbo-q
+  bilibili: https://space.bilibili.com/39005111
+  youtube: https://www.youtube.com/@PotatoSalad_animation
   dblp: https://dblp.uni-trier.de/pid/420/3540.html
   education:
     [

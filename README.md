@@ -4,13 +4,14 @@ A restrained, responsive research homepage built with Jekyll and jekyll-scholar.
 
 ## Content
 
-- `_pages/home.md`: introduction, experience, and education. Current focus: foundation-model Web Coding and 3D at StepFun.
-- `_data/pi.yml`: contact and profile links.
-- `assets/ref.bib`: the complete publication list, unchanged by the redesign. `pub_order` controls ordering; optional `role`, `arxiv`, `link`, `url`, `doi`, `github`, `demo`, `image`, and `file` fields are supported.
+- `_pages/home.md`: introduction, Contact + Social Media → Work Experience → Education → Research → Internships. StepFun is shown as a two-stage timeline: pre-employment internship (2026.04–2026.09, GUI Agents), then FTE (2026.09–present, Web Coding and 3D).
+- `_data/pi.yml`: aliases, email, WeChat ID, and profile links. Contact leads the page, including email and WeChat, with Bilibili and YouTube alongside.
+- `assets/ref.bib`: the publication list and complete author names. `pub_order` controls ordering; optional `role`, `arxiv`, `link`, `url`, `doi`, `github`, `demo`, `image`, and `file` fields are supported.
+- `_data/publication_authors.yml`: ordered author names and verification sources; Junbo Qi is highlighted. Animer is credited using the source repository’s contributor list. Keep this data and BibTeX synchronized. Pelican-VL uses the official project page’s author header.
 - `_layouts/bibtemplate.html`: publication rendering. Abstracts and BibTeX use native keyboard-accessible disclosures; they work without JavaScript.
 - `_sass/SHB_css.scss`: layout, colors, responsive and print styles.
 - `_includes/head.html`: metadata, stylesheet, optional analytics, and MathJax.
-- `images/monogram.svg`: site favicon.
+- `images/monogram.svg`: geometric 3D mark used by the header and favicon.
 - `_config.yml`: site title, description, URL, and bibliography settings.
 
 ## Develop

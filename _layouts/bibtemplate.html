@@ -9,7 +9,9 @@
       {% elsif entry.doi %}<a href="https://doi.org/{{ entry.doi }}" target="_blank" rel="noopener noreferrer">{{ entry.title }}</a>
       {% else %}{{ entry.title }}{% endif %}
     </h3>
-    <p class="pub-authors">{{ entry.author }}{% if entry.role %}<span class="pub-role">{{ entry.role }}</span>{% endif %}</p>
+    {% assign author_record = site.data.publication_authors[entry.key] %}
+    <p class="pub-authors">{% if author_record.label %}<span class="author-label">{{ author_record.label }}: </span>{% endif %}{% if author_record.names %}{% for author in author_record.names %}{% if author == 'Junbo Qi' %}<strong class="author-self">{{ author | escape }}</strong>{% else %}<span class="author-name">{{ author | escape }}</span>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% else %}{{ entry.author }}{% endif %}</p>
+    {% if entry.role %}<p class="pub-role">{{ entry.role }}</p>{% endif %}
     {% if entry.image %}{% assign imgpath = '/images/papers/' | append: entry.image %}{% for file in site.static_files %}{% if file.path == imgpath %}<img class="pub-image" src="{{ imgpath | relative_url }}" alt="Overview of {{ entry.title | escape }}" loading="lazy">{% endif %}{% endfor %}{% endif %}
     <div class="pub-links">
       {% if entry.arxiv %}<a href="{{ entry.arxiv }}" target="_blank" rel="noopener noreferrer">arXiv ↗</a>{% endif %}
