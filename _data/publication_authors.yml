@@ -33,6 +33,9 @@ qi2026adagrpo:
   - Xingzhi Yao
   - Shengjie Li
   source: https://arxiv.org/abs/2606.08480
+  equal_contributors:
+  - Kewei Xu
+  - Junbo Qi
 qi2026genrec:
   names:
   - Yanyan Zou
