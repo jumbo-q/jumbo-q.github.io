@@ -1,7 +1,7 @@
 # Site settings
 title: Junbo Qi
 email: junboqi.2003@gmail.com
-description: Junbo Qi's academic homepage — Multi-Modal LLMs, Generative Recommendation, and Embodied Intelligence
+description: Junbo Qi — Foundation models at StepFun, focusing on Web Coding and 3D. Research in multimodal post-training, generative recommendation, and embodied intelligence.
 baseurl: ""
 url: "https://jumbo-q.github.io"
 
@@ -83,3 +83,4 @@ exclude:
   - switch_theme.sh
   - tags
   - Rakefile
+

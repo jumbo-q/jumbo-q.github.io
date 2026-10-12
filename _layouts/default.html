@@ -1,23 +1,20 @@
 <!DOCTYPE html>
-<html>
-
-  {% include head.html %}
-
-  <body>
-
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ site.google_tag_manager }}"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-
-    <div class="container-fluid" style="font-size: medium;">
-      <div class="row">
-        {{ content }}
-      </div>
-    </div>
-
-    {% include footer.html %}
-
-  </body>
-
+<html lang="en">
+{% include head.html %}
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% if site.google_tag_manager %}
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ site.google_tag_manager }}" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+  {% endif %}
+  <header class="site-header shell">
+    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Junbo Qi — home">JQ<span aria-hidden="true">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}#research">Research</a>
+      <a href="{{ '/' | relative_url }}#experience">Experience</a>
+      <a href="mailto:{{ site.email }}">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main" class="shell" tabindex="-1">{{ content }}</main>
+  {% include footer.html %}
+</body>
 </html>

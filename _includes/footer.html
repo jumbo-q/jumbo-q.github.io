@@ -1,29 +1,4 @@
-<br />
-<section id="footer">
-	<div class="container-footer">
-		<div class="panel-footer">
-			<div class="row">
-				<div class="col-sm-4">
-					<h5>Contact</h5>
-					<p>{{ site.contact }}</p>
-				</div>
-				<div class="col-sm-4">
-					<h5>About</h5>
-					<p>{{ site.affiliation }}</p>
-				</div>
-
-				<div class="col-sm-4">
-					<h5>Coordinates</h5>
-					<p>{{ site.location }}</p>
-				</div>
-
-			</div>
-
-			<center>
-				<p>&copy {{ "now" | date: "%Y" }} {{site.title | escape }} </p>
-			</center>
-		</div>
-	</div>
-	</div>
-
-	<script src="{{ "/assets/javascript/bootstrap/bootstrap.bundle.min.js" | relative_url }}"></script>
+<footer class="site-footer shell">
+  <div><a class="footer-contact" href="mailto:{{ site.email }}">Let’s talk research.<span aria-hidden="true">↗</span></a><p>{{ site.email }}</p></div>
+  <div class="footer-meta"><span>© {{ 'now' | date: '%Y' }} {{ site.title | escape }}</span><a href="#top">Back to top ↑</a></div>
+</footer>
