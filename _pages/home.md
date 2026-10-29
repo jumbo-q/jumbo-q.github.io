@@ -11,8 +11,8 @@ permalink: /
     <p class="aliases">{% for member in site.data.pi %}{{ member.aliases | join: " / " }}{% endfor %}</p>
   </div>
   <div class="hero-intro">
-    <p class="hero-focus">Foundation Models<br><span>Web Coding</span></p>
-    <p class="hero-bio">Focused on 3D Coding.</p>
+    <p class="hero-focus">Foundation Models<br><span>Web Coding (Focused on 3D Coding.)</span></p>
+    <!-- <p class="hero-bio">Focused on 3D Coding.</p> -->
   </div>
 </section>
 <section class="section contact-section" id="contact" aria-labelledby="contact-title">
