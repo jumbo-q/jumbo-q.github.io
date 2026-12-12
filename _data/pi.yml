@@ -1,4 +1,6 @@
-- name: Junbo Qi (戚俊博)
+- name: Junbo Qi
+  chinese_name: 戚俊博
+  pinyin: Qi Junbo
   # photo: profile-placeholder.svg  # add your photo file to /images and uncomment this line
   info: Foundation Models · Web Coding, StepFun (阶跃星辰)
   aliases: [clay, 土豆]

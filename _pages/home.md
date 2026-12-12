@@ -6,8 +6,11 @@ permalink: /
 <div markdown="0">
 <section class="hero" aria-labelledby="hero-name">
   <div class="hero-identity">
-    <h1 id="hero-name">Junbo <span class="surname">Qi</span></h1>
-    <p class="chinese-name" lang="zh-CN">戚俊博</p>
+    {% assign person = site.data.pi.first %}
+    <h1 id="hero-name">
+      {{ person.name | escape }}
+      <span class="chinese-name" lang="zh-CN">{{ person.chinese_name | escape }} <span lang="zh-Latn">{{ person.pinyin | escape }}</span></span>
+    </h1>
     <p class="aliases">{% for member in site.data.pi %}{{ member.aliases | join: " / " }}{% endfor %}</p>
   </div>
   <div class="hero-intro">

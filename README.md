@@ -5,7 +5,7 @@ A restrained, responsive research homepage built with Jekyll and jekyll-scholar.
 ## Content
 
 - `_pages/home.md`: introduction, Contact + Social Media → Work Experience → Education → Research → Internships. StepFun is shown as a two-stage timeline: pre-employment internship (2026.04–2026.09, GUI Agents), then FTE (2026.09–present, Web Coding and 3D).
-- `_data/pi.yml`: aliases, email, WeChat ID, and profile links. Contact leads the page, including email and WeChat, with Bilibili and YouTube alongside.
+- `_data/pi.yml` supplies the English name, Chinese name and family-name-first pinyin used in the heading, page title and ProfilePage markup. It also holds aliases and profile links.
 - `assets/ref.bib`: the publication list and complete author names. `pub_order` controls ordering; optional `role`, `arxiv`, `link`, `url`, `doi`, `github`, `demo`, `image`, and `file` fields are supported.
 - `_data/publication_authors.yml`: ordered author names and verification sources; Junbo Qi is highlighted. Animer is credited using the source repository’s contributor list. Keep this data and BibTeX synchronized. Pelican-VL uses the official project page’s author header.
 - `_layouts/bibtemplate.html`: publication rendering. Abstracts and BibTeX use native keyboard-accessible disclosures; they work without JavaScript.
@@ -36,6 +36,8 @@ The layout adapts to narrow mobile screens without hiding content. Text links re
 ## Deployment
 
 Pushes to `main` trigger `.github/workflows/jekyll-deploy.yml`. The existing Jekyll build publishes to GitHub Pages. Repository **Settings → Pages → Source** must be **GitHub Actions**.
+
+`robots.txt` points to `sitemap.xml`, which lists only the canonical homepage. Keep the 32-character hexadecimal `.txt` file at the site root for [IndexNow verification](https://www.indexnow.org/documentation). Submissions are manual after publishing a content change.
 
 MIT. See `LICENSE`.
 

@@ -1,7 +1,9 @@
 # Site settings
 title: Junbo Qi
 email: junboqi.2003@gmail.com
-description: Junbo Qi — Foundation models and Web Coding at StepFun, with a focus on 3D Coding. Research in multimodal post-training, generative recommendation, and embodied intelligence.
+description: >-
+  戚俊博（Qi Junbo）的个人主页。现就职于阶跃星辰多模态智能团队，专注于网页与 3D 代码生成。
+  Junbo Qi works on foundation models and web coding at StepFun. Research, publications and contact information.
 baseurl: ""
 url: "https://jumbo-q.github.io"
 
