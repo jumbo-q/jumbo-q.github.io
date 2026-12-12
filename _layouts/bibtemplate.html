@@ -2,7 +2,10 @@
 ---
 <article class="publication" aria-labelledby="title-{{ entry.key }}">
   <div class="pub-body">
-    <p class="pub-venue">{% if entry.booktitle %}{{ entry.booktitle }}{% elsif entry.journal %}{{ entry.journal }}{% if entry.year %} · {{ entry.year }}{% endif %}{% endif %}</p>
+    <p class="pub-venue">
+      {% if entry.booktitle %}{{ entry.booktitle }}{% elsif entry.journal %}{{ entry.journal }}{% if entry.year %} · {{ entry.year }}{% endif %}{% endif %}
+      {% if entry.role and entry.role != 'Co-First Author' %}<span class="pub-role"> · {{ entry.role }}</span>{% endif %}
+    </p>
     <h3 id="title-{{ entry.key }}" class="pub-title">
       {% if entry.arxiv %}<a href="{{ entry.arxiv }}" target="_blank" rel="noopener noreferrer">{{ entry.title }}</a>
       {% elsif entry.url %}<a href="{{ entry.url }}" target="_blank" rel="noopener noreferrer">{{ entry.title }}</a>
@@ -11,7 +14,6 @@
     </h3>
     {% assign author_record = site.data.publication_authors[entry.key] %}
     <p class="pub-authors">{% if author_record.label %}<span class="author-label">{{ author_record.label }}: </span>{% endif %}{% if author_record.names %}{% for author in author_record.names %}{% if author == 'Junbo Qi' %}<strong class="author-self">{{ author | escape }}{% if author_record.equal_contributors contains author %}<sup class="contribution-mark" aria-label="equal contribution">*</sup>{% endif %}</strong>{% else %}<span class="author-name">{{ author | escape }}{% if author_record.equal_contributors contains author %}<sup class="contribution-mark" aria-label="equal contribution">*</sup>{% endif %}</span>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% else %}{{ entry.author }}{% endif %}</p>
-    {% if entry.role and entry.role != 'Co-First Author' %}<p class="pub-role">{{ entry.role }}</p>{% endif %}
     {% if entry.image %}{% assign imgpath = '/images/papers/' | append: entry.image %}{% for file in site.static_files %}{% if file.path == imgpath %}<img class="pub-image" src="{{ imgpath | relative_url }}" alt="Overview of {{ entry.title | escape }}" loading="lazy">{% endif %}{% endfor %}{% endif %}
     <div class="pub-links">
       {% if entry.arxiv %}<a href="{{ entry.arxiv }}" target="_blank" rel="noopener noreferrer">arXiv ↗</a>{% endif %}
@@ -20,8 +22,6 @@
       {% if entry.github %}<a href="{{ entry.github }}" target="_blank" rel="noopener noreferrer">Code ↗</a>{% endif %}
       {% if entry.demo %}<a href="{{ entry.demo }}" target="_blank" rel="noopener noreferrer">Demo ↗</a>{% endif %}
       {% if entry.file %}{% assign pdfpath = '/papers/' | append: entry.file %}{% for file in site.static_files %}{% if file.path == pdfpath %}<a href="{{ pdfpath | relative_url }}">PDF ↗</a>{% endif %}{% endfor %}{% endif %}
-    </div>
-    <div class="pub-disclosures">
       {% if entry.abstract %}<details><summary>Abstract<span class="sr-only"> for {{ entry.title }}</span></summary><p>{{ entry.abstract | escape }}</p></details>{% endif %}
       <details><summary>BibTeX<span class="sr-only"> for {{ entry.title }}</span></summary><pre>{{ entry.bibtex | escape }}</pre></details>
     </div>
