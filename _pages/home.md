@@ -64,7 +64,7 @@ permalink: /
 </section>
 <section class="section education-section" id="education" aria-labelledby="education-title">
   <div class="section-heading"><div><span class="section-number">02 /</span><h2 id="education-title">Education</h2></div></div>
-  <div class="education-row"><div><h3>Waseda University</h3><p>M.Eng. in Information, Production and Systems</p><p class="education-note">MEXT Scholar · Advised by Prof. Osamu Yoshie</p></div><span class="date">2024 — 2026</span></div>
+  <div class="education-row"><div><h3>Waseda University</h3><p>M.Eng. in Computer Science (Information, Production and Systems)</p><p class="education-note">MEXT Scholar · Advised by Prof. Osamu Yoshie</p></div><span class="date">2024 — 2026</span></div>
   <div class="education-row"><div><h3>Southeast University</h3><p>B.Eng. in Traffic Engineering · School of Transportation</p></div><span class="date">2021 — 2025</span></div>
 </section>
 <section class="section research-section" id="research" aria-labelledby="research-title">
