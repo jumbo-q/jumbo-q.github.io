@@ -3,86 +3,79 @@ title: "Junbo Qi"
 layout: homelay
 permalink: /
 ---
-{% assign person = site.data.pi.first %}
 <div markdown="0">
 <section class="hero" aria-labelledby="hero-name">
-  <div>
-    <h1 id="hero-name">{{ person.name | escape }} <span lang="zh-CN">{{ person.chinese_name | escape }}</span></h1>
-    <p class="research-area">{{ person.research_area | escape }}</p>
-    <p class="intro">I work on foundation models with StepFun’s Multimodal Intelligence Team.</p>
-    <div class="links profile-links">
-      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
-      {% if person.github %}<a href="{{ person.github }}">GitHub</a>{% endif %}
-      {% if person.dblp %}<a href="{{ person.dblp }}">DBLP</a>{% endif %}
-      {% if person.scholar %}<a href="{{ person.scholar }}">Scholar</a>{% endif %}
-      {% if person.cv %}<a href="{{ person.cv | relative_url }}">CV</a>{% endif %}
-      {% if person.researchgate %}<a href="{{ person.researchgate }}">ResearchGate</a>{% endif %}
-    </div>
+  <div class="hero-identity">
+    {% assign person = site.data.pi.first %}
+    <h1 id="hero-name">
+      {{ person.name | escape }}
+      <span class="chinese-name" lang="zh-CN">{{ person.chinese_name | escape }} <span lang="zh-Latn">{{ person.pinyin | escape }}</span></span>
+    </h1>
+    <p class="aliases">{% for member in site.data.pi %}{{ member.aliases | join: " / " }}{% endfor %}</p>
   </div>
-  <img class="surface" src="{{ '/images/surface.svg' | relative_url }}" alt="" width="380" height="260">
-</section>
-
-<section class="section" id="experience" aria-labelledby="work-title">
-  <h2 id="work-title">Work</h2>
-  <div>
-    <h3>StepFun <span class="company-cn" lang="zh-CN">阶跃星辰</span></h3>
-    <div class="entry role">
-      <div><h4>Full-time</h4><p>{{ person.research_area | escape }}</p></div>
-      <span class="date"><time datetime="2026-09">Sep 2026</time> – Present</span>
-    </div>
-    <div class="entry role">
-      <div><h4>Pre-employment intern</h4><p>GUI agents</p></div>
-      <span class="date"><time datetime="2026-04">Apr 2026</time> – <time datetime="2026-09">Sep 2026</time></span>
-    </div>
+  <div class="hero-intro">
+    <p class="hero-focus">Foundation Models<br><span>Web Coding &amp; 3D Coding</span></p>
   </div>
 </section>
-
-<section class="section" id="internships" aria-labelledby="internships-title">
-  <h2 id="internships-title">Internships</h2>
-  <div class="internships">
-    <div><h3>JD.com <span>Model Department</span></h3><p>Post-training for generative recommendation</p></div>
-    <div><h3>X-Humanoid <span>WFM System Team</span></h3><p>Post-training for embodied vision-language models</p></div>
-    <div><h3>Codesk Inc. <span>AI Application</span></h3><p>Generative AI and agents</p></div>
-  </div>
-</section>
-
-<section class="section" id="education" aria-labelledby="education-title">
-  <h2 id="education-title">Education</h2>
-  <div>
-    <div class="entry">
-      <div>
-        <h3>Waseda University</h3>
-        <p>M.Eng. in Information, Production and Systems</p>
-        <p class="note">MEXT Scholar · Advised by Prof. Osamu Yoshie</p>
+<section class="section contact-section" id="contact" aria-labelledby="contact-title">
+  <div class="contact-columns">
+    <div>
+      <h2 id="contact-title">Contact</h2>
+      <dl class="contact-list">
+        <div><dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+        {% for member in site.data.pi %}{% if member.wechat %}<div><dt>WeChat</dt><dd class="wechat-id">{{ member.wechat }}</dd></div>{% endif %}{% endfor %}
+      </dl>
+    <div class="profile-links" aria-label="Profile links">
+      {% for member in site.data.pi %}
+      {% if member.github %}<a href="{{ member.github }}" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>{% endif %}
+      {% if member.dblp %}<a href="{{ member.dblp }}" target="_blank" rel="noopener noreferrer">DBLP <span aria-hidden="true">↗</span></a>{% endif %}
+      {% if member.scholar %}<a href="{{ member.scholar }}" target="_blank" rel="noopener noreferrer">Scholar <span aria-hidden="true">↗</span></a>{% endif %}
+      {% if member.cv %}<a href="{{ member.cv | relative_url }}">CV <span aria-hidden="true">↗</span></a>{% endif %}
+      {% if member.researchgate %}<a href="{{ member.researchgate }}" target="_blank" rel="noopener noreferrer">ResearchGate <span aria-hidden="true">↗</span></a>{% endif %}
+      {% endfor %}
+    </div>
+    </div>
+    <div class="social-media" id="social" aria-labelledby="social-title">
+      <h2 id="social-title">Social Media</h2>
+      <div class="social-links">
+        {% for member in site.data.pi %}
+        <a href="{{ member.bilibili }}" target="_blank" rel="noopener noreferrer">Bilibili <span aria-hidden="true">↗</span></a>
+        <a href="{{ member.youtube }}" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
+        {% endfor %}
       </div>
-      <span class="date">2024 – 2026</span>
-    </div>
-    <div class="entry">
-      <div><h3>Southeast University</h3><p>B.Eng. in Traffic Engineering · School of Transportation</p></div>
-      <span class="date">2021 – 2025</span>
     </div>
   </div>
 </section>
-
-<section class="section" id="research" aria-labelledby="research-title">
-  <div class="research-label">
-    <h2 id="research-title">Research</h2>
-    <p class="note">* Equal contribution</p>
+<section class="section" id="experience" aria-labelledby="experience-title">
+  <div class="section-heading"><div><span class="section-number">01 /</span><h2 id="experience-title">Work Experience</h2></div></div>
+  <article class="employer" aria-labelledby="stepfun-title">
+  <header class="work-company"><h3 id="stepfun-title">StepFun <span lang="zh-CN">阶跃星辰</span></h3><p>Multimodal Intelligence Team</p></header>
+  <div class="career-stages">
+  <div class="career-row">
+    <div><h4>Full-time <span class="employment-type">FTE</span></h4><p>Foundation Models</p><p class="career-focus">Web Coding &amp; 3D Coding</p></div>
+    <span class="date"><time datetime="2026-09">2026.09</time> — Present</span>
   </div>
+  <div class="career-row">
+    <div><h4>Pre-employment Intern</h4><p>Foundation Models · GUI Agents</p></div>
+    <span class="date"><time datetime="2026-04">2026.04</time> — <time datetime="2026-09">2026.09</time></span>
+  </div>
+  </div>
+  </article>
+</section>
+<section class="section education-section" id="education" aria-labelledby="education-title">
+  <div class="section-heading"><div><span class="section-number">02 /</span><h2 id="education-title">Education</h2></div></div>
+  <div class="education-row"><div><h3>Waseda University</h3><p>M.Eng. in Information, Production and Systems</p><p class="education-note">MEXT Scholar · Advised by Prof. Osamu Yoshie</p></div><span class="date">2024 — 2026</span></div>
+  <div class="education-row"><div><h3>Southeast University</h3><p>B.Eng. in Traffic Engineering · School of Transportation</p></div><span class="date">2021 — 2025</span></div>
+</section>
+<section class="section research-section" id="research" aria-labelledby="research-title">
+  <div class="section-heading"><div><span class="section-number">03 /</span><h2 id="research-title">Research</h2></div></div>
+  <p class="research-note"><span aria-hidden="true">*</span> Equal contribution</p>
   {% bibliography %}
 </section>
-
-<section class="section" id="contact" aria-labelledby="contact-title">
-  <h2 id="contact-title">Contact</h2>
-  <dl class="contacts">
-    <dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
-    {% if person.wechat %}<dt>WeChat</dt><dd class="wechat-id">{{ person.wechat | escape }}</dd>{% endif %}
-    <dt id="social">Social</dt>
-    <dd class="links">
-      {% if person.bilibili %}<a href="{{ person.bilibili }}">Bilibili</a>{% endif %}
-      {% if person.youtube %}<a href="{{ person.youtube }}">YouTube</a>{% endif %}
-      <span class="note">{{ person.aliases | join: " / " | escape }}</span>
-    </dd>
-  </dl>
+<section class="section" id="internships" aria-labelledby="internships-title">
+  <div class="section-heading"><div><span class="section-number">04 /</span><h2 id="internships-title">Internships</h2></div></div>
+  <div class="experience-row"><h3>JD.com</h3><div><p>Model Department</p><span>Post-training for generative recommendation</span></div></div>
+  <div class="experience-row"><h3>X-Humanoid</h3><div><p>WFM System Team</p><span>Embodied VLM post-training</span></div></div>
+  <div class="experience-row"><h3>Codesk Inc.</h3><div><p>AI Application</p><span>AIGC &amp; agents</span></div></div>
 </section>
 </div>
