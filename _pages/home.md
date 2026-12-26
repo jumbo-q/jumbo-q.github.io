@@ -49,7 +49,7 @@ permalink: /
 <section class="section" id="experience" aria-labelledby="experience-title">
   <div class="section-heading"><div><span class="section-number">01 /</span><h2 id="experience-title">Work Experience</h2></div></div>
   <article class="employer" aria-labelledby="stepfun-title">
-  <header class="work-company"><h3 id="stepfun-title">StepFun <span lang="zh-CN">阶跃星辰</span></h3><p>Multimodal Intelligence Team</p></header>
+  <header class="work-company"><h3 id="stepfun-title">StepFun <span lang="zh-CN">阶跃星辰</span></h3><p>Post-Training Team</p></header>
   <div class="career-stages">
   <div class="career-row">
     <div><h4>Full-time <span class="employment-type">FTE</span></h4><p>Foundation Models</p><p class="career-focus">Web Coding &amp; 3D Coding</p></div>
