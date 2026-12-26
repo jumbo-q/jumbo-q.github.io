@@ -74,8 +74,8 @@ permalink: /
 </section>
 <section class="section" id="internships" aria-labelledby="internships-title">
   <div class="section-heading"><div><span class="section-number">04 /</span><h2 id="internships-title">Internships</h2></div></div>
-  <div class="experience-row"><h3>JD.com</h3><div><p>Model Department</p><span>Post-training for generative recommendation</span></div></div>
-  <div class="experience-row"><h3>X-Humanoid</h3><div><p>WFM System Team</p><span>Embodied VLM post-training</span></div></div>
+  <div class="experience-row"><h3>JD.com</h3><div><p>Model Department</p><span>Generative recommendation for the homepage feed</span></div></div>
+  <div class="experience-row"><h3>X-Humanoid</h3><div><p>WFM System Team</p><span>VLM post-training for embodied AI</span></div></div>
   <div class="experience-row"><h3>Codesk Inc.</h3><div><p>AI Application</p><span>AIGC &amp; agents</span></div></div>
 </section>
 </div>
