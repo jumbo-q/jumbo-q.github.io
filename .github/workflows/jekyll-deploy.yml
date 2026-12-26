@@ -18,6 +18,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      homepage_sha256: ${{ steps.homepage.outputs.sha256 }}
     steps:
       - uses: actions/checkout@v4
 
@@ -35,6 +37,13 @@ jobs:
           JEKYLL_ENV: production
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
 
+      - name: Check generated homepage and stylesheet
+        id: homepage
+        run: |
+          test -s _site/index.html
+          test -s _site/assets/main.css
+          echo "sha256=$(sha256sum _site/index.html | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -50,3 +59,19 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Verify the published homepage matches this build
+        timeout-minutes: 5
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED_SHA256: ${{ needs.build.outputs.homepage_sha256 }}
+        run: |
+          for attempt in {1..12}; do
+            if curl -fsSL --max-time 12 "${PAGE_URL}?deploy=${GITHUB_RUN_ID}-${attempt}" -o homepage.html &&
+              echo "$EXPECTED_SHA256  homepage.html" | sha256sum --check; then
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::GitHub Pages did not serve the new homepage at $PAGE_URL"
+          exit 1
